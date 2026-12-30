@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+xgen.h
+*.dll
+*.exe
+*.lib
+*.obj
+*.map
+*.mod
+dist/
+/3-ukrainian-voice/tools/raw/
+/3-ukrainian-voice/tools/build/
+/3-ukrainian-voice/tools/tasks.json

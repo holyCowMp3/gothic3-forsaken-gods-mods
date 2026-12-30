@@ -1,0 +1,17 @@
+LIBRARY user32.dll
+EXPORTS
+wsprintfA
+wsprintfW
+GetAsyncKeyState@4
+MapVirtualKeyA@8
+GetForegroundWindow@0
+GetWindowThreadProcessId@8
+DrawTextW@20
+keybd_event@16
+mouse_event@20
+SetCursorPos@8
+SetWindowsHookExA@16
+CallNextHookEx@16
+GetCursorPos@4
+ScreenToClient@8
+ClientToScreen@8
